@@ -6,5 +6,6 @@ app = Flask(__name__)
 def welcome():
     return f"<center><big> welcome to Flaskapp </big></center>"
 
+@app.route('\')
 if __name__ == '__main__':
     app.run(debug=True)
